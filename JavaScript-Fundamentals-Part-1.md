@@ -104,17 +104,11 @@
 
 | Data Type | Description | Example |
 | --- | --- | --- |
-| Number | → Floating point numbers
-    → Used for decimals and integers | → let age = 23; |
-| String | → Sequence of characters
-    → Used for text | → let firstName = “Uzair”; |
-| Boolean | → Logical type that can only be true or false
-    → Used for taking decisions | → let fullAge = true; |
-| Undefined | → Value taken by a variable that is not yet defined (’empty value’)
-    → The variable has been declared but not assigned a value yet 
-    → Empty variable holds the value of undefined and is of type undefined | → let children; |
-| Null | → Also means ‘empty value’
-    → Assignment value indicating the absence of a value  | → let age = null; |
+| Number | → Floating point numbers → Used for decimals and integers | → let age = 23; |
+| String | → Sequence of characters → Used for text | → let firstName = “Uzair”; |
+| Boolean | → Logical type that can only be true or false → Used for taking decisions | → let fullAge = true; |
+| Undefined | → Value taken by a variable that is not yet defined (’empty value’) → The variable has been declared but not assigned a value yet → Empty variable holds the value of undefined and is of type undefined | → let children; |
+| Null | → Also means ‘empty value’ → Assignment value indicating the absence of a value  | → let age = null; |
 | Symbol (ES2015) | → Value that is unique and cannot be changed  |  |
 | BigInt (ES2020) | → Larger integers than the Number type can hold  |  |
 
