@@ -1,5 +1,3 @@
-# JavaScript Fundamentals Part 2
-
 # Strict Mode
 
 **Strict Mode** — is a way to opt-in to a restricted variant of JavaScript
