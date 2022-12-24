@@ -59,7 +59,7 @@ logger(); // Function Call
 
 ```jsx
 function adder(a, b) {
-		return a + b;
+	return a + b;
 }
 console.log(adder(3,2)); // returns 5
 ```
@@ -248,10 +248,10 @@ join(separator);
 ```jsx
 // Syntax 
 const person = {
-		firstName: "Uzair", 
-		lastName: "Mohiuddin", 
-		age: 23, 
-		eyeColor: "brown",
+	firstName: "Uzair", 
+	lastName: "Mohiuddin", 
+	age: 23, 
+	eyeColor: "brown",
 };
 ```
 
@@ -308,7 +308,7 @@ person.fullName(); // Uzair Mohiuddin
 
 ```jsx
 for (let i = 0; i < 5; i++) {
-		// block of code 
+	// block of code 
 }
 ```
 
@@ -319,7 +319,7 @@ for (let i = 0; i < 5; i++) {
 
 ```jsx
 for (key in object) {
-		// block of code 
+	// block of code 
 }
 ```
 
@@ -332,7 +332,7 @@ for (key in object) {
 
 ```jsx
 for (variable of iterable) {
-		// block of code
+	// block of code
 }
 ```
 
