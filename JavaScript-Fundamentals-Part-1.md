@@ -15,7 +15,7 @@
 
 (4) **Multi-Paradigm Language** = Can use different programming styles (i.e., declarative, imperative)
 
-![Untitled](https://github.com/uzaaaiiir/javascript-course/blob/main/course-notes/JavaScript%20Fundamentals%20Part%201%20f91fd0222bbb4e719d189268be46cced/Untitled.png)
+![Header](https://github.com/uzaaaiiir/javascript-course/blob/main/course-notes/JavaScript%20Fundamentals%20Part%201%20f91fd0222bbb4e719d189268be46cced/Untitled.png)
 ---
 # Role of JavaScript in Web Development
 
